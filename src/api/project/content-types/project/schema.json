@@ -54,6 +54,70 @@
         "Support KMUTT’s organization projects (งานภายใน)",
         "Consultant & Outsource projects (งานภายนอก)"
       ]
+    },
+    "client_logo": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "private": true
+    },
+    "owner": {
+      "type": "string",
+      "private": true
+    },
+    "start_date": {
+      "type": "date",
+      "private": true
+    },
+    "end_date": {
+      "type": "date",
+      "private": true
+    },
+    "demo_url": {
+      "type": "string",
+      "private": true
+    },
+    "repo_url": {
+      "type": "string",
+      "private": true
+    },
+    "internal_view": {
+      "type": "boolean",
+      "default": false,
+      "private": true
+    },
+    "timeline": {
+      "type": "component",
+      "repeatable": true,
+      "component": "project.timeline-item",
+      "private": true
+    },
+    "time_spent": {
+      "type": "component",
+      "repeatable": true,
+      "component": "project.time-entry",
+      "private": true
+    },
+    "notes_title": {
+      "type": "string",
+      "private": true
+    },
+    "notes": {
+      "type": "richtext",
+      "private": true
+    },
+    "isap_showcase": {
+      "type": "boolean",
+      "default": false
+    },
+    "isap_team": {
+      "type": "string"
     }
   }
 }

@@ -1,0 +1,31 @@
+{
+  "collectionName": "components_shared_contact_cards",
+  "info": {
+    "displayName": "Contact card",
+    "description": "Copy for the dark contact name-card modal"
+  },
+  "options": {},
+  "attributes": {
+    "eyebrow": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "email_label": {
+      "type": "string"
+    },
+    "side_title": {
+      "type": "string"
+    },
+    "side_caption": {
+      "type": "string"
+    },
+    "button_label": {
+      "type": "string"
+    }
+  }
+}

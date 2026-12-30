@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_isap_facts",
+  "info": {
+    "displayName": "Fact"
+  },
+  "options": {},
+  "attributes": {
+    "value": {
+      "type": "string"
+    },
+    "label": {
+      "type": "string"
+    }
+  }
+}

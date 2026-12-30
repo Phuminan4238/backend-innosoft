@@ -57,11 +57,39 @@
       "enum": [
         "staff",
         "partner",
-        "intern"
+        "intern",
+        "alumni"
       ]
     },
     "order": {
       "type": "integer"
+    },
+    "email": {
+      "type": "string"
+    },
+    "github_url": {
+      "type": "string"
+    },
+    "linkedin_url": {
+      "type": "string"
+    },
+    "website_url": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "bio_en": {
+      "type": "text"
+    },
+    "instagram_url": {
+      "type": "string"
+    },
+    "facebook_url": {
+      "type": "string"
+    },
+    "cohort": {
+      "type": "string"
     }
   }
 }

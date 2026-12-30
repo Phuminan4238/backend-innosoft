@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_project_timeline_items",
+  "info": {
+    "displayName": "Timeline item"
+  },
+  "options": {},
+  "attributes": {
+    "phase": {
+      "type": "string"
+    },
+    "start_date": {
+      "type": "date"
+    },
+    "end_date": {
+      "type": "date"
+    },
+    "result": {
+      "type": "string"
+    }
+  }
+}

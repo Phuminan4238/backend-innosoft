@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_project_time_entries",
+  "info": {
+    "displayName": "Time entry"
+  },
+  "options": {},
+  "attributes": {
+    "person": {
+      "type": "string"
+    },
+    "role": {
+      "type": "string"
+    },
+    "hours": {
+      "type": "decimal"
+    }
+  }
+}

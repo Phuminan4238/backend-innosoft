@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_isap_steps",
+  "info": {
+    "displayName": "Step / card"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    }
+  }
+}

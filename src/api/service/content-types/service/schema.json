@@ -37,6 +37,23 @@
         "Development",
         "Training"
       ]
+    },
+    "headline": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "text"
+    },
+    "cta_label": {
+      "type": "string"
+    },
+    "order": {
+      "type": "integer"
+    },
+    "contact": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.contact-card"
     }
   }
 }

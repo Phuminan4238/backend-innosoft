@@ -1,0 +1,42 @@
+{
+  "kind": "collectionType",
+  "collectionName": "isap_positions",
+  "info": {
+    "singularName": "isap-position",
+    "pluralName": "isap-positions",
+    "displayName": "ISAP position",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text"
+    },
+    "skills": {
+      "type": "string"
+    },
+    "slots": {
+      "type": "integer"
+    },
+    "is_open": {
+      "type": "boolean",
+      "default": true
+    },
+    "order": {
+      "type": "integer"
+    },
+    "work_mode": {
+      "type": "string"
+    },
+    "duration": {
+      "type": "string"
+    }
+  }
+}
